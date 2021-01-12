@@ -8,7 +8,7 @@ This class is invoked when a new watch button is clicked in the debugging panel.
 2. WatchesRootNode.java
 This class handles adding and editing of marked objects and variables that are being watched
 
-3. XDebuggerInplaceEditor.java
+3. XDebuggerWatchInplaceEditor.java
 This class shows the input box that allows typing the name of the variable to watch and has the logic for keeping track of marked objects and variables in the current stack frame as well as mapping between marked objects and their corresponding variable names.
 User Inputs known as expressions is intercepted and if they contain a hash( #) symbol, the expression is used to select the marked object in a list and the key is used to get the corresponding variable name which is used to create the watch expression
 
